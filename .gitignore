@@ -1,0 +1,16 @@
+﻿build/
+x64/
+.vs/
+packages/
+Debug/
+Release/
+*.user
+*.suo
+*.log
+piper/
+*.exe
+*.dll
+*.lib
+*.pdb
+CMakeCache.txt
+CMakeFiles/
